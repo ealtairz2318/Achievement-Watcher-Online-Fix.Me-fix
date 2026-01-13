@@ -1,0 +1,2 @@
+1. Run Bat Installer
+2. Your done go test it on a game.
